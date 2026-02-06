@@ -1,0 +1,149 @@
+.flat-template {
+  font-family: "Arial", sans-serif;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 20mm;
+  background: white;
+  color: #333;
+  line-height: 1.6;
+}
+
+.flat-header {
+  border-bottom: 3px solid #333;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.flat-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  color: #333;
+  font-weight: 700;
+}
+
+.flat-header h2 {
+  margin: 0.5rem 0;
+  font-size: 1.25rem;
+  color: #666;
+  font-weight: 400;
+}
+
+.flat-contact {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.flat-section {
+  margin-bottom: 1.5rem;
+}
+
+.flat-section h3 {
+  font-size: 1.25rem;
+  color: #333;
+  margin: 0 0 1rem 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+}
+
+.flat-section p {
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.flat-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.flat-skill-category {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.flat-skill-category strong {
+  color: #333;
+}
+
+.flat-skill-category span {
+  color: #666;
+}
+
+.flat-job {
+  margin-bottom: 1.5rem;
+}
+
+.flat-job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.flat-job h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.flat-job .company {
+  margin: 0.25rem 0 0 0;
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.flat-job .dates {
+  font-size: 0.9rem;
+  color: #888;
+  white-space: nowrap;
+}
+
+.flat-job .job-summary {
+  margin: 0.5rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.job-highlights {
+  margin: 0.5rem 0 0 1.5rem;
+  padding: 0;
+  color: #555;
+}
+
+.job-highlights li {
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.flat-education {
+  margin-bottom: 1rem;
+}
+
+.flat-education h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.flat-education p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+@media print {
+  .flat-template {
+    padding: 0;
+    max-width: 100%;
+  }
+}

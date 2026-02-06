@@ -1,0 +1,238 @@
+.modern-template {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  max-width: 210mm;
+  margin: 0 auto;
+  background: white;
+  min-height: 297mm;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar */
+.modern-sidebar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem 1.5rem;
+}
+
+.modern-profile {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.modern-profile h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.modern-profile .title {
+  margin: 0.5rem 0 0 0;
+  font-size: 1rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.sidebar-section {
+  margin-bottom: 2rem;
+}
+
+.sidebar-section h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+.contact-item {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.contact-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  opacity: 0.8;
+  font-size: 0.85rem;
+}
+
+.contact-item span {
+  display: block;
+  word-break: break-word;
+}
+
+.skill-group {
+  margin-bottom: 1.5rem;
+}
+
+.skill-group h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Main Content */
+.modern-main {
+  padding: 2rem 2.5rem;
+  background: white;
+}
+
+.modern-section {
+  margin-bottom: 2rem;
+}
+
+.modern-section h2 {
+  margin: 0 0 1.25rem 0;
+  font-size: 1.5rem;
+  color: #667eea;
+  font-weight: 700;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.modern-section h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+.summary-text {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.modern-job {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modern-job:last-child {
+  border-bottom: none;
+}
+
+.job-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.modern-job h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.job-date {
+  font-size: 0.9rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.company-name {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.05rem;
+  color: #667eea;
+  font-weight: 500;
+}
+
+.job-description {
+  margin: 0.75rem 0;
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.job-highlights {
+  margin: 0.75rem 0 0 1.5rem;
+  padding: 0;
+  color: #666;
+}
+
+.job-highlights li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.modern-education {
+  margin-bottom: 1.5rem;
+}
+
+.edu-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+}
+
+.modern-education h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.edu-date {
+  font-size: 0.9rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.institution {
+  margin: 0;
+  font-size: 1rem;
+  color: #667eea;
+  font-weight: 500;
+}
+
+@media print {
+  .modern-template {
+    max-width: 100%;
+  }
+
+  .modern-sidebar {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

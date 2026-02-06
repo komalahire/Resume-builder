@@ -1,0 +1,238 @@
+.stackoverflow-template {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0;
+  background: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: #242729;
+  min-height: 297mm;
+}
+
+/* Header */
+.so-header {
+  background: #f48024;
+  color: white;
+  padding: 2.5rem 3rem;
+  text-align: center;
+}
+
+.so-header h1 {
+  margin: 0;
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: white;
+}
+
+.so-header h2 {
+  margin: 0.75rem 0 0 0;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: white;
+  opacity: 0.95;
+}
+
+/* Contact Bar */
+.so-contact-bar {
+  background: #2d2d2d;
+  color: white;
+  padding: 1rem 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 0.9rem;
+}
+
+.so-contact-bar a {
+  color: #f48024;
+  text-decoration: none;
+}
+
+.so-contact-bar a:hover {
+  text-decoration: underline;
+}
+
+/* Content */
+.so-content {
+  padding: 2.5rem 3rem;
+}
+
+.so-section {
+  margin-bottom: 2.5rem;
+}
+
+.so-section h3 {
+  margin: 0 0 1.25rem 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f48024;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #f48024;
+}
+
+.so-summary {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #3c4146;
+  margin: 0;
+}
+
+/* Skills */
+.so-skills-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.so-skill-group {
+  margin-bottom: 0.5rem;
+}
+
+.so-skill-group h4 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #242729;
+}
+
+.so-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.so-tag {
+  display: inline-block;
+  background: #e1ecf4;
+  color: #39739d;
+  padding: 0.4rem 0.75rem;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid #d0e3f1;
+}
+
+/* Work Experience */
+.so-job {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e3e6e8;
+}
+
+.so-job:last-child {
+  border-bottom: none;
+}
+
+.so-job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+  gap: 1rem;
+}
+
+.so-job-left {
+  flex: 1;
+}
+
+.so-job h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #242729;
+}
+
+.so-company {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #f48024;
+  font-weight: 600;
+}
+
+.so-dates {
+  font-size: 0.9rem;
+  color: #6a737c;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.so-job-summary {
+  margin: 0.75rem 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #3c4146;
+}
+
+.so-highlights {
+  margin: 0.75rem 0 0 1.5rem;
+  padding: 0;
+  color: #3c4146;
+}
+
+.so-highlights li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.so-highlights li::marker {
+  color: #f48024;
+}
+
+/* Education */
+.so-education {
+  margin-bottom: 1.5rem;
+}
+
+.so-edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.so-edu-left {
+  flex: 1;
+}
+
+.so-education h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #242729;
+}
+
+.so-institution {
+  margin: 0;
+  font-size: 1rem;
+  color: #6a737c;
+  font-weight: 500;
+}
+
+/* Languages */
+.so-languages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.so-language {
+  font-size: 0.95rem;
+  color: #3c4146;
+}
+
+.so-language strong {
+  color: #242729;
+  font-weight: 600;
+}
+
+@media print {
+  .stackoverflow-template {
+    max-width: 100%;
+  }
+
+  .so-header,
+  .so-contact-bar {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

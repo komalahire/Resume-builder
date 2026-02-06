@@ -1,0 +1,234 @@
+.even-template {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 25mm 20mm;
+  background: white;
+  font-family: "Helvetica", "Arial", sans-serif;
+  color: #000;
+  min-height: 297mm;
+}
+
+/* Header */
+.even-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 4px solid #000;
+}
+
+.even-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 3rem;
+  font-weight: 300;
+  color: #000;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.even-title {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #666;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.even-intro {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  max-width: 700px;
+  margin: 1.25rem auto 0;
+}
+
+/* Body Layout */
+.even-body {
+  display: grid;
+  grid-template-columns: 1fr 1.75fr;
+  gap: 3rem;
+}
+
+.even-section {
+  margin-bottom: 2rem;
+}
+
+.even-section h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #000;
+}
+
+/* Left Column - Contact & Skills */
+.even-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.even-contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.even-contact-item strong {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.even-contact-item span,
+.even-contact-item a {
+  font-size: 0.9rem;
+  color: #444;
+  word-break: break-word;
+}
+
+.even-contact-item a {
+  text-decoration: none;
+}
+
+.even-contact-item a:hover {
+  text-decoration: underline;
+}
+
+.even-skill {
+  margin-bottom: 1.5rem;
+}
+
+.even-skill h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.even-skill ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.even-skill li {
+  padding: 0.3rem 0;
+  font-size: 0.9rem;
+  color: #444;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.even-skill li::before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  color: #000;
+}
+
+.even-languages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.even-language {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.even-language strong {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.even-language span {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Right Column - Experience & Education */
+.even-job,
+.even-education {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.even-job:last-child,
+.even-education:last-child {
+  border-bottom: none;
+}
+
+.even-job-header,
+.even-edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+  gap: 1rem;
+}
+
+.even-job h3,
+.even-education h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #000;
+  flex: 1;
+}
+
+.even-date {
+  font-size: 0.85rem;
+  color: #666;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.even-company,
+.even-institution {
+  font-size: 1rem;
+  color: #444;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.even-job-summary {
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+.even-highlights {
+  margin: 0.75rem 0 0 1.25rem;
+  padding: 0;
+  color: #444;
+}
+
+.even-highlights li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.even-highlights li::marker {
+  color: #000;
+}
+
+@media print {
+  .even-template {
+    padding: 0;
+    max-width: 100%;
+  }
+}
